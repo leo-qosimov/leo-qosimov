@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://github.com/leo-qosimov">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Leo+%F0%9F%91%8B;I'm+learning+%E2%80%94+don't+judge+%F0%9F%98%84;Building+in+public%2C+one+commit+at+a+time" alt="typing intro" />
+  </a>
+</p>
 
-<!--
-**leo-qosimov/leo-qosimov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./dashboard.svg" alt="Leo's GitHub dashboard: contributions, ASCII portrait and stats" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=leo-qosimov&color=39d353&style=flat-square&label=profile+views" alt="profile views" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- dashboard.svg is regenerated daily by .github/workflows/dashboard.yml -->
