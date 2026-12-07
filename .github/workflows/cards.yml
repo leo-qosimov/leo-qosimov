@@ -1,4 +1,4 @@
-name: Update profile dashboard
+name: Refresh profile cards
 
 on:
   schedule:
@@ -6,28 +6,28 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/dashboard.yml"]
+    paths: ["scripts/cards.py", ".github/workflows/cards.yml"]
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  cards:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pillow
-      - name: Generate dashboard.svg
+      - name: Render heatmap + stats from real data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
-        run: python scripts/generate.py
+        run: python scripts/cards.py
+      # Commits as github-actions[bot], so these refreshes never count toward your own streak.
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dashboard.svg
-          git diff --cached --quiet || (git commit -m "chore: update dashboard" && git push)
+          git add cards/heatmap.svg cards/stats.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh profile cards" && git push)

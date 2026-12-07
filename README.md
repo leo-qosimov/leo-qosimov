@@ -1,15 +1,33 @@
-<p align="center">
-  <a href="https://github.com/leo-qosimov">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Leo+%F0%9F%91%8B;I'm+learning+%E2%80%94+don't+judge+%F0%9F%98%84;Building+in+public%2C+one+commit+at+a+time" alt="typing intro" />
-  </a>
+<!-- Cards are animated SVGs. heatmap.svg + stats.svg refresh daily (.github/workflows/cards.yml);
+     portrait.svg + wordmark.svg are made once with scripts/art.py. -->
+<div align="center">
+
+<img src="./cards/wordmark.svg" width="860" alt="LEO in 3D ASCII letters" />
+
+<h3><code>leo@github ~ $ ./contributions.sh</code></h3>
+
+<img src="./cards/heatmap.svg" width="860" alt="Leo's GitHub contribution graph, refreshed daily" />
+
+<h3><code>leo@github ~ $ whoami</code></h3>
+
+<table>
+<tr>
+<td valign="top"><img src="./cards/portrait.svg" width="420" alt="Leo Qosimov as ASCII art" /></td>
+<td valign="top"><img src="./cards/stats.svg" width="420" alt="Leo's streak and contribution stats, refreshed daily" /></td>
+</tr>
+</table>
+
+<h3><code>leo@github ~ $ ./links.sh</code></h3>
+
+<p><b>Learning in public · building one commit at a time</b></p>
+
+<p>
+<a href="https://github.com/leo-qosimov"><img src="https://img.shields.io/badge/GitHub-leo--qosimov-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<!-- add yours: copy a line, change the label/colour/link
+<a href="https://www.instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-YOUR__HANDLE-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR__HANDLE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+-->
+<img src="https://komarev.com/ghpvc/?username=leo-qosimov&color=3fb950&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views" />
 </p>
 
-<p align="center">
-  <img src="./dashboard.svg" alt="Leo's GitHub dashboard: contributions, ASCII portrait and stats" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=leo-qosimov&color=39d353&style=flat-square&label=profile+views" alt="profile views" />
-</p>
-
-<!-- dashboard.svg is regenerated daily by .github/workflows/dashboard.yml -->
+</div>
