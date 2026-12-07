@@ -1,10 +1,6 @@
-<!-- Cards are animated SVGs. heatmap.svg + stats.svg refresh daily (.github/workflows/cards.yml);
+<!-- Cards are animated SVGs. stats.svg refreshes daily (.github/workflows/cards.yml);
      logo.svg is made once with scripts/art.py. -->
 <div align="center">
-
-<h3><code>leo@github ~ $ ./contributions.sh</code></h3>
-
-<img src="./cards/heatmap.svg" width="860" alt="Leo's GitHub contribution graph, refreshed daily" />
 
 <h3><code>leo@github ~ $ whoami</code></h3>
 

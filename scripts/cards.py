@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily cards from real GitHub data: cards/heatmap.svg and cards/stats.svg.
+"""Daily card from real GitHub data: cards/stats.svg (GitHub already shows the contribution graph).
 
 Runs in GitHub Actions (env GITHUB_TOKEN, GH_USER). `--demo` uses random data for previews.
 Standard library only.
@@ -19,7 +19,6 @@ USER = os.environ.get("GH_USER", "leo-qosimov")
 SHORT = os.environ.get("PROMPT_NAME", "leo")
 FONT = "'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 PANEL, BOX, BORDER, TEXT, MUTED, GREEN = "#0f141b", "#161b22", "#30363d", "#e6edf3", "#7d8590", "#3fb950"
-LEVELS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
 
 
 # ---------- data ----------
@@ -83,56 +82,6 @@ def stats(days):
 
 def rng(r):
     return f"{r[0]:%b %-d} – {r[1]:%b %-d}" if r else "start today"
-
-
-# ---------- heatmap ----------
-def heatmap(days, s):
-    cell, gap = 13, 3
-    weeks = []
-    for d, c in days:
-        if not weeks or d.weekday() == 6:
-            weeks.append([])
-        weeks[-1].append((d, c))
-    weeks = weeks[-53:]
-    left, top = 56, 46
-    W = left + len(weeks) * (cell + gap) + 18
-    H = top + 7 * (cell + gap) + 54
-    q = sorted(c for _, c in days if c)
-    cuts = [q[int(len(q) * f)] for f in (.25, .5, .75)] if q else [1, 2, 3]
-
-    def lvl(c):
-        return 0 if c == 0 else 1 + sum(c > k for k in cuts)
-
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">',
-         """<style>.m{fill:#7d8590;font-size:11px}
-         .c{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.6,.5,1) forwards}
-         .f{opacity:0;animation:fade .6s ease forwards}
-         @keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
-         @keyframes fade{to{opacity:1}}</style>""",
-         f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="10" fill="{PANEL}" stroke="{BORDER}"/>']
-    last = None
-    for wi, wk in enumerate(weeks):
-        first = wk[0][0]
-        if first.day <= 7 and first.month != last and wi < len(weeks) - 2:
-            o.append(f'<text class="m" x="{left + wi * (cell + gap)}" y="{top - 9}">{first:%b}</text>')
-            last = first.month
-        for d, c in wk:
-            r = (d.weekday() + 1) % 7
-            delay = .15 + wi * .028 + r * .012
-            o.append(f'<rect class="c" style="animation-delay:{delay:.2f}s" x="{left + wi * (cell + gap)}" y="{top + r * (cell + gap)}" '
-                     f'width="{cell}" height="{cell}" rx="3" fill="{LEVELS[lvl(c)]}"><title>{c} on {d:%b %-d, %Y}</title></rect>')
-    for r, lab in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-        o.append(f'<text class="m" x="16" y="{top + r * (cell + gap) + 10}">{lab}</text>')
-    y = top + 7 * (cell + gap) + 20
-    end = .15 + len(weeks) * .028
-    o.append(f'<text class="f" style="animation-delay:{end:.1f}s" x="{left}" y="{y}" font-size="13" fill="{TEXT}" font-weight="700">'
-             f'{s["total"]:,} contributions in the last year</text>')
-    lx = W - 18 - 5 * (cell + gap) - 74
-    o.append(f'<text class="m" x="{lx}" y="{y}">Less</text>')
-    for i, col in enumerate(LEVELS):
-        o.append(f'<rect x="{lx + 34 + i * (cell + gap)}" y="{y - 11}" width="{cell}" height="{cell}" rx="3" fill="{col}"/>')
-    o.append(f'<text class="m" x="{lx + 38 + 5 * (cell + gap)}" y="{y}">More</text></svg>')
-    return "\n".join(o)
 
 
 # ---------- stats card (terminal window, same size as the portrait) ----------
@@ -199,7 +148,6 @@ def main():
     days = demo() if "--demo" in sys.argv else fetch()
     s = stats(days)
     CARDS.mkdir(exist_ok=True)
-    (CARDS / "heatmap.svg").write_text(heatmap(days, s), encoding="utf-8")
     (CARDS / "stats.svg").write_text(stats_card(s), encoding="utf-8")
     print(f"cards updated: {s['total']} contributions, streak {s['cur']}, longest {s['best']}")
 
