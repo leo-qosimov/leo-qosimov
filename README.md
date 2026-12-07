@@ -1,8 +1,6 @@
 <!-- Cards are animated SVGs. heatmap.svg + stats.svg refresh daily (.github/workflows/cards.yml);
-     portrait.svg + wordmark.svg are made once with scripts/art.py. -->
+     logo.svg is made once with scripts/art.py. -->
 <div align="center">
-
-<img src="./cards/wordmark.svg" width="860" alt="LEO in 3D ASCII letters" />
 
 <h3><code>leo@github ~ $ ./contributions.sh</code></h3>
 
@@ -12,7 +10,7 @@
 
 <table>
 <tr>
-<td valign="top"><img src="./cards/portrait.svg" width="420" alt="Leo Qosimov as ASCII art" /></td>
+<td valign="top"><img src="./cards/logo.svg" width="420" alt="Sentinel logo as ASCII art" /></td>
 <td valign="top"><img src="./cards/stats.svg" width="420" alt="Leo's streak and contribution stats, refreshed daily" /></td>
 </tr>
 </table>
