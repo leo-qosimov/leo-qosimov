@@ -5,7 +5,7 @@
 
 <table>
 <tr>
-<td valign="top"><img src="./cards/logo.svg" width="420" alt="Sentinel logo as ASCII art" /></td>
+<td valign="top"><img src="./cards/logo.svg?v=2" width="420" alt="Sentinel logo as ASCII art" /></td>
 <td valign="top"><img src="./cards/stats.svg" width="420" alt="Leo's streak and contribution stats, refreshed daily" /></td>
 </tr>
 </table>
