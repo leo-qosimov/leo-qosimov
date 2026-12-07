@@ -84,7 +84,7 @@ def rng(r):
     return f"{r[0]:%b %-d} – {r[1]:%b %-d}" if r else "start today"
 
 
-# ---------- stats card (terminal window, same size as the portrait) ----------
+# ---------- stats card (same size as the logo card) ----------
 def stats_card(s):
     W, H = 840, 880
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">',
@@ -95,10 +95,7 @@ def stats_card(s):
          @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
          @keyframes grow{to{transform:scaleY(1)}}@keyframes fade{to{opacity:1}}</style>""",
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="10" fill="{PANEL}" stroke="{BORDER}"/>',
-         f'<path d="M.5 34 V10.5 a10 10 0 0 1 10-10 H{W-10.5} a10 10 0 0 1 10 10 V34 Z" fill="{BOX}"/>',
-         f'<line x1="0" y1="34" x2="{W}" y2="34" stroke="{BORDER}"/>',
-         '<circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>',
-         f'<text x="{W/2}" y="22" text-anchor="middle" font-size="13" fill="{MUTED}">{SHORT}@github: ~$ ./stats.sh</text>']
+         ]
     bd, bc = s["best_day"]
     boxes = [
         ("current streak", f'{s["cur"]}', "days", rng(s["cur_range"]), True),
@@ -112,7 +109,7 @@ def stats_card(s):
     bw, bh = (W - 2 * pad - gap) / 2, 132
     for i, (lab, val, unit, sub, hi) in enumerate(boxes):
         x = pad + (i % 2) * (bw + gap)
-        y = 34 + pad + (i // 2) * (bh + gap)
+        y = pad + (i // 2) * (bh + gap)
         vw = len(val) * 27
         o.append(f'<g class="b" style="animation-delay:{.25 + i * .12:.2f}s">'
                  f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="8" fill="{BOX}" stroke="{BORDER}"/>'
@@ -121,7 +118,7 @@ def stats_card(s):
                  + (f'<text class="l" x="{x + 30 + vw}" y="{y + 86}" font-size="20">{escape(unit)}</text>' if unit else "")
                  + f'<text class="s" x="{x + 20}" y="{y + 114}">{escape(sub)}</text></g>')
     # contributions / month
-    cy = 34 + pad + 3 * (bh + gap)
+    cy = pad + 3 * (bh + gap)
     ch = H - cy - pad
     o.append(f'<g class="b" style="animation-delay:1s"><rect x="{pad}" y="{cy}" width="{W - 2 * pad}" height="{ch}" rx="8" fill="{BOX}" stroke="{BORDER}"/>'
              f'<text class="l" x="{pad + 20}" y="{cy + 34}">$ contributions / month</text></g>')

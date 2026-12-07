@@ -30,10 +30,6 @@ def window(w, h, title, body, footer=""):
   @keyframes blink{{50%{{opacity:0}}}}
 </style>
 <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="10" fill="{PANEL}" stroke="{BORDER}"/>
-<path d="M.5 34 V10.5 a10 10 0 0 1 10-10 H{w-10.5} a10 10 0 0 1 10 10 V34 Z" fill="#161b22"/>
-<line x1="0" y1="34" x2="{w}" y2="34" stroke="{BORDER}"/>
-<circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>
-<text x="{w/2}" y="22" text-anchor="middle" font-size="13" fill="{MUTED}">{escape(title)}</text>
 {body}
 {footer}
 </svg>"""
@@ -108,7 +104,7 @@ def portrait(cutout_path, cols=120):
     cell_w = art_w / cols
     line_h = cell_w * cell_aspect
     font_size = round(cell_w / .6, 2)
-    y0 = 34 + (H - 68 - rows * line_h) / 2 + line_h
+    y0 = (H - 34 - rows * line_h) / 2 + line_h
     body = typed_rows(lines, pad, y0, art_w, line_h, font_size, per_row=0.045)
     done = 0.4 + rows * 0.045 + 0.4
     svg = window(W, H, f"{USER}@github: ~$ ./portrait.sh", body,
@@ -140,7 +136,7 @@ def logo(path, cols=110):
     line_h = cell_w * cell_aspect
     font_size = round(cell_w / .6, 2)
     x0 = (W - art_w) / 2
-    y0 = 34 + (H - 34 - rows * line_h) / 2 + line_h
+    y0 = (H - rows * line_h) / 2 + line_h
     body = typed_rows(lines, x0, y0, art_w, line_h, font_size, per_row=0.05)
     done = 0.4 + rows * 0.05 + 0.4
     svg = window(W, H, f"{USER}@github: ~$ ./logo.sh", body)
