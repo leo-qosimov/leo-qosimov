@@ -10,9 +10,9 @@
 </tr>
 </table>
 
-<h3><code>leo@github ~ $ ./links.sh</code></h3>
 
-<p><b>Learning in public · building one commit at a time</b></p>
+
+<p><b>just cooking</b></p>
 
 <p>
 <a href="https://github.com/leo-qosimov"><img src="https://img.shields.io/badge/GitHub-leo--qosimov-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
