@@ -2,7 +2,6 @@
      logo.svg is made once with scripts/art.py. -->
 <div align="center">
 
-<h3><code>leo@github ~ $ whoami</code></h3>
 
 <table>
 <tr>
