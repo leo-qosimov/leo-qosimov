@@ -15,7 +15,6 @@
 <p><b>just cooking</b></p>
 
 <p>
-<a href="https://github.com/leo-qosimov"><img src="https://img.shields.io/badge/GitHub-leo--qosimov-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <!-- add yours: copy a line, change the label/colour/link
 <a href="https://www.instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-YOUR__HANDLE-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR__HANDLE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
