@@ -121,7 +121,7 @@ def portrait(cutout_path, cols=120):
 LOGO_RAMP = " .:-=+*#%@"  # dark background -> blank, bright logo -> dense
 
 
-def logo(path, cols=110, name="Leo Qosimov · Sentinel"):
+def logo(path, cols=110):
     """Bright logo on a dark (or transparent) background -> ASCII, typed in like the portrait."""
     src = Image.open(path).convert("RGBA")
     bg = Image.new("RGBA", src.size, "black")
@@ -140,10 +140,10 @@ def logo(path, cols=110, name="Leo Qosimov · Sentinel"):
     line_h = cell_w * cell_aspect
     font_size = round(cell_w / .6, 2)
     x0 = (W - art_w) / 2
-    y0 = 34 + (H - 68 - rows * line_h) / 2 + line_h
+    y0 = 34 + (H - 34 - rows * line_h) / 2 + line_h
     body = typed_rows(lines, x0, y0, art_w, line_h, font_size, per_row=0.05)
     done = 0.4 + rows * 0.05 + 0.4
-    svg = window(W, H, f"{USER}@github: ~$ ./logo.sh", body, prompt_footer(W, H, "whoami", name, done))
+    svg = window(W, H, f"{USER}@github: ~$ ./logo.sh", body)
     (CARDS / "logo.svg").write_text(svg, encoding="utf-8")
     print(f"cards/logo.svg  {cols}x{rows} chars, animation {done:.1f}s")
 
