@@ -9,33 +9,33 @@
 <g class="b" style="animation-delay:0.25s"><rect x="24.0" y="24" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="44.0" y="58">$ current streak</text><text x="44.0" y="110" font-size="46" font-weight="700" fill="#3fb950">0</text><text class="l" x="81.0" y="110" font-size="20">days</text><text class="s" x="44.0" y="138">start today</text></g>
 <g class="b" style="animation-delay:0.37s"><rect x="428.0" y="24" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="448.0" y="58">$ longest streak</text><text x="448.0" y="110" font-size="46" font-weight="700" fill="#e6edf3">3</text><text class="l" x="485.0" y="110" font-size="20">days</text><text class="s" x="448.0" y="138">Dec 5 – Dec 7</text></g>
 <g class="b" style="animation-delay:0.49s"><rect x="24.0" y="172" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="44.0" y="206">$ contributions</text><text x="44.0" y="258" font-size="46" font-weight="700" fill="#e6edf3">18</text><text class="s" x="44.0" y="286">in the last year</text></g>
-<g class="b" style="animation-delay:0.61s"><rect x="428.0" y="172" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="448.0" y="206">$ active days</text><text x="448.0" y="258" font-size="46" font-weight="700" fill="#e6edf3">5</text><text class="l" x="485.0" y="258" font-size="20">/ 369</text><text class="s" x="448.0" y="286">1% of the year</text></g>
+<g class="b" style="animation-delay:0.61s"><rect x="428.0" y="172" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="448.0" y="206">$ active days</text><text x="448.0" y="258" font-size="46" font-weight="700" fill="#e6edf3">5</text><text class="l" x="485.0" y="258" font-size="20">/ 370</text><text class="s" x="448.0" y="286">1% of the year</text></g>
 <g class="b" style="animation-delay:0.73s"><rect x="24.0" y="320" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="44.0" y="354">$ best day</text><text x="44.0" y="406" font-size="46" font-weight="700" fill="#e6edf3">8</text><text class="s" x="44.0" y="434">Dec 6</text></g>
 <g class="b" style="animation-delay:0.85s"><rect x="428.0" y="320" width="388.0" height="132" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="448.0" y="354">$ avg / active day</text><text x="448.0" y="406" font-size="46" font-weight="700" fill="#e6edf3">3.6</text><text class="s" x="448.0" y="434">contributions</text></g>
 <g class="b" style="animation-delay:1s"><rect x="24" y="468" width="792" height="388" rx="8" fill="#161b22" stroke="#30363d"/><text class="l" x="44" y="502">$ contributions / month</text></g>
-<rect class="bar" style="animation-delay:1.20s" x="55.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Jan 2026: 0</title></rect>
-<text class="s" x="75.3" y="842" text-anchor="middle">J</text>
-<rect class="bar" style="animation-delay:1.27s" x="117.9" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Feb 2026: 0</title></rect>
-<text class="s" x="138.0" y="842" text-anchor="middle">F</text>
-<rect class="bar" style="animation-delay:1.34s" x="180.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Mar 2026: 0</title></rect>
-<text class="s" x="200.7" y="842" text-anchor="middle">M</text>
-<rect class="bar" style="animation-delay:1.41s" x="243.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Apr 2026: 0</title></rect>
-<text class="s" x="263.3" y="842" text-anchor="middle">A</text>
-<rect class="bar" style="animation-delay:1.48s" x="305.9" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>May 2026: 0</title></rect>
-<text class="s" x="326.0" y="842" text-anchor="middle">M</text>
-<rect class="bar" style="animation-delay:1.55s" x="368.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Jun 2026: 0</title></rect>
+<rect class="bar" style="animation-delay:1.20s" x="55.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Feb 2026: 0</title></rect>
+<text class="s" x="75.3" y="842" text-anchor="middle">F</text>
+<rect class="bar" style="animation-delay:1.27s" x="117.9" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Mar 2026: 0</title></rect>
+<text class="s" x="138.0" y="842" text-anchor="middle">M</text>
+<rect class="bar" style="animation-delay:1.34s" x="180.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Apr 2026: 0</title></rect>
+<text class="s" x="200.7" y="842" text-anchor="middle">A</text>
+<rect class="bar" style="animation-delay:1.41s" x="243.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>May 2026: 0</title></rect>
+<text class="s" x="263.3" y="842" text-anchor="middle">M</text>
+<rect class="bar" style="animation-delay:1.48s" x="305.9" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Jun 2026: 0</title></rect>
+<text class="s" x="326.0" y="842" text-anchor="middle">J</text>
+<rect class="bar" style="animation-delay:1.55s" x="368.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Jul 2026: 0</title></rect>
 <text class="s" x="388.7" y="842" text-anchor="middle">J</text>
-<rect class="bar" style="animation-delay:1.62s" x="431.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Jul 2026: 0</title></rect>
-<text class="s" x="451.3" y="842" text-anchor="middle">J</text>
-<rect class="bar" style="animation-delay:1.69s" x="493.9" y="781.8" width="40.1" height="34.2" rx="3" fill="#238636"><title>Aug 2026: 2</title></rect>
-<text class="s" x="514.0" y="842" text-anchor="middle">A</text>
-<rect class="bar" style="animation-delay:1.76s" x="556.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Sep 2026: 0</title></rect>
-<text class="s" x="576.7" y="842" text-anchor="middle">S</text>
-<rect class="bar" style="animation-delay:1.83s" x="619.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Oct 2026: 0</title></rect>
-<text class="s" x="639.3" y="842" text-anchor="middle">O</text>
-<rect class="bar" style="animation-delay:1.90s" x="681.9" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Nov 2026: 0</title></rect>
-<text class="s" x="702.0" y="842" text-anchor="middle">N</text>
-<rect class="bar" style="animation-delay:1.97s" x="744.6" y="542.0" width="40.1" height="274.0" rx="3" fill="#3fb950"><title>Dec 2026: 16</title></rect>
-<text class="s" x="764.7" y="842" text-anchor="middle">D</text>
-<text class="f" style="animation-delay:2.2s" x="764.7" y="532.0" text-anchor="middle" font-size="15" fill="#e6edf3">16</text>
+<rect class="bar" style="animation-delay:1.62s" x="431.3" y="781.8" width="40.1" height="34.2" rx="3" fill="#238636"><title>Aug 2026: 2</title></rect>
+<text class="s" x="451.3" y="842" text-anchor="middle">A</text>
+<rect class="bar" style="animation-delay:1.69s" x="493.9" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Sep 2026: 0</title></rect>
+<text class="s" x="514.0" y="842" text-anchor="middle">S</text>
+<rect class="bar" style="animation-delay:1.76s" x="556.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Oct 2026: 0</title></rect>
+<text class="s" x="576.7" y="842" text-anchor="middle">O</text>
+<rect class="bar" style="animation-delay:1.83s" x="619.3" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Nov 2026: 0</title></rect>
+<text class="s" x="639.3" y="842" text-anchor="middle">N</text>
+<rect class="bar" style="animation-delay:1.90s" x="681.9" y="542.0" width="40.1" height="274.0" rx="3" fill="#3fb950"><title>Dec 2026: 16</title></rect>
+<text class="s" x="702.0" y="842" text-anchor="middle">D</text>
+<text class="f" style="animation-delay:2.2s" x="702.0" y="532.0" text-anchor="middle" font-size="15" fill="#e6edf3">16</text>
+<rect class="bar" style="animation-delay:1.97s" x="744.6" y="813.0" width="40.1" height="3.0" rx="3" fill="#238636"><title>Jan 2027: 0</title></rect>
+<text class="s" x="764.7" y="842" text-anchor="middle">J</text>
 </svg>
